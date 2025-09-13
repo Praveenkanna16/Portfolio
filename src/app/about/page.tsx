@@ -43,26 +43,26 @@ import { TbTerminal2 } from "react-icons/tb";
 const CONTACT_LINKS = [
   {
     name: "Email",
-    content: "abhijitzende75@gmail",
-    href: "mailto:abhijitzende75@gmail.com",
+    content: "krpraveenkanna06@gmail",
+    href: "mailto:krpraveenkanna06@gmail.com",
     icon: <FaEnvelope height={"50px"} />,
   },
   {
     name: "Phone",
-    content: "1234567890",
-    href: "tel:8308509180",
+    content: "+91 9876543210",
+    href: "tel:+917904729229",
     icon: <FaPhone height={"50px"} />,
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/zende-abhijit/",
-    content: "/zende-abhijit",
+    href: "https://www.linkedin.com/in/praveen-kanna-k-r-506b0a2b7/",
+    content: "/praveen-kanna-k-r-506b0a2b7",
     icon: <FaLinkedin height={"50px"} />,
   },
   {
     name: "GitHub",
-    href: "https://github.com/Abhiz2411",
-    content: "/naresh-khatri",
+    href: "https://github.com/Praveenkanna16",
+    content: "/Praveenkanna16",
     icon: <FaGithub height={"50px"} />,
   },
 ];
@@ -110,18 +110,18 @@ const TOOLS = [
     icon: <FaDocker size={"50px"} color="#2496ed" />,
     color: "#2496ed",
   },
-  {
-    name: "NginX",
-    content: "Next.js is a React framework for production",
-    icon: <DiNginx size={"50px"} color="#008000" />,
-    color: "#008000",
-  },
-  {
-    name: "Vue.js",
-    content: "Next.js is a React framework for production",
-    icon: <FaVuejs size={"50px"} color="#41b883" />,
-    color: "#41b883",
-  },
+  // {
+  //   name: "NginX",
+  //   content: "Next.js is a React framework for production",
+  //   icon: <DiNginx size={"50px"} color="#008000" />,
+  //   color: "#008000",
+  // },
+  // {
+  //   name: "Vue.js",
+  //   content: "Next.js is a React framework for production",
+  //   icon: <FaVuejs size={"50px"} color="#41b883" />,
+  //   color: "#41b883",
+  // },
   {
     name: "Express.js",
     content: "Next.js is a React framework for production",
@@ -170,12 +170,12 @@ const TOOLS = [
     icon: <SiVisualstudiocode size={"50px"} color="#007acc" />,
     color: "#007acc",
   },
-  {
-    name: "VIM",
-    content: "Next.js is a React framework for production",
-    icon: <DiVim size={"50px"} color="#fff" />,
-    color: "#000000",
-  },
+  // {
+  //   name: "VIM",
+  //   content: "Next.js is a React framework for production",
+  //   icon: <DiVim size={"50px"} color="#fff" />,
+  //   color: "#000000",
+  // },
   {
     name: "Prettier",
     content: "Next.js is a React framework for production",
@@ -200,19 +200,19 @@ const TOOLS = [
     icon: <SiVercel size={"50px"} color="#fff" />,
     color: "#000000",
   },
-  {
-    name: "Linux",
-    content: "Next.js is a React framework for production",
-    icon: <FaLinux size={"50px"} color="#fff" />,
-    color: "#000000",
-  },
-  {
-    name: "Kubuntu",
-    content: "Next.js is a React framework for production",
-    // give me correct color for  kubuntu
-    icon: <SiKubuntu size={"50px"} color="#0077C4" />,
-    color: "#000000",
-  },
+  // {
+  //   name: "Linux",
+  //   content: "Next.js is a React framework for production",
+  //   icon: <FaLinux size={"50px"} color="#fff" />,
+  //   color: "#000000",
+  // },
+  // {
+  //   name: "Kubuntu",
+  //   content: "Next.js is a React framework for production",
+  //   // give me correct color for  kubuntu
+  //   icon: <SiKubuntu size={"50px"} color="#0077C4" />,
+  //   color: "#000000",
+  // },
   {
     name: "Terminal",
     content: "Next.js is a React framework for production",
@@ -251,9 +251,9 @@ function Page() {
                 />
               </div>
               <div className="flex flex-col gap-3 lg:items-center ml-10 md:ml-20 lg:ml-0">
-                <p className="text-center text-xl">Naresh Khatri</p>
+                <p className="text-center text-xl">Praveen Kanna K R</p>
                 <div className="text-xs bg-zinc-700 w-fit px-3 py-1 rounded-full">
-                  Web Developer
+                  Full Stack Developer
                 </div>
               </div>
             </div>
@@ -287,15 +287,14 @@ function Page() {
           >
             <h1 className="text-3xl mb-10 lg:md-20">About me</h1>
             <p className="mb-10 text-roboto">
-              Hey there! I&apos;m Abhijit, a Comp. Sci. Engineer with 1.5 year experience in Devlopment, DevOps and 
-              Database management with hands-on experience in deploying & automating workflows, and 
-              collaborating with foreign clients. Strong analytical skills,effective communication,
-              and a team-oriented approach to driving process improvements and delivering results.
+              Hey there! I&apos;m Praveen Kanna K R, a passionate Full Stack Developer with expertise in modern web technologies. 
+              I specialize in building responsive web applications, implementing robust backend solutions, and creating seamless user experiences. 
+              With strong problem-solving abilities and effective communication skills, I&apos;m committed to delivering high-quality software solutions 
+              that make a real impact.
             </p>
             <p className="mb-10">
-              When I&apos;m not coding, you can find me [Your
-              Interests/Hobbies], exploring new technologies, or sipping coffee
-              while brainstorming my next project.
+              When I&apos;m not coding, you can find me exploring new technologies, contributing to open-source projects, 
+              or sipping coffee while brainstorming my next innovative project. I&apos;m always eager to learn and grow in the ever-evolving world of technology.
             </p>
             <h1 className="text-3xl mb-10 lg:md-20">Stuff I use</h1>
             <div className="mb-5">
