@@ -53,8 +53,14 @@ const SocketContextProvider = ({ children }: { children: ReactNode }) => {
 
   // SETUP SOCKET.IO
   useEffect(() => {
-    const username =  localStorage.getItem("username") || generateRandomCursor().name
-    const socket = io(process.env.NEXT_PUBLIC_WS_URL!, {
+    // Only connect if WebSocket URL is provided
+    if (!process.env.NEXT_PUBLIC_WS_URL) {
+      console.warn("WebSocket URL not provided, skipping real-time features");
+      return;
+    }
+
+    const username = localStorage.getItem("username") || generateRandomCursor().name;
+    const socket = io(process.env.NEXT_PUBLIC_WS_URL, {
       query: { username },
     });
     setSocket(socket);

@@ -309,8 +309,8 @@ const projects: Project[] = [
     id: "sarvamexports",
     category: "B2B Digital Showroom",
     title: "Sarvam Exports",
-    src: "/assets/projects-screenshots/sarvamexports/1.png",
-    screenshots: ["1.png", "2.png", "3.png", "4.png", "5.png"],
+    src: "/assets/projects-screenshots/sarvamexports/1.svg",
+    screenshots: ["1.svg"],
     live: "https://sarvam-exports.vercel.app/",
     github: "https://github.com/Praveenkanna16/Sarvam-Exports",
     skills: {
@@ -325,15 +325,15 @@ const projects: Project[] = [
           </TypographyP>
           <TypographyP className="font-mono ">
             I built this project to create a modern, elegant, and highly interactive web presence for a home textile export company. 
-            The goal wasn't just to build another e-commerce site, but a proper B2B digital showroom designed to impress 
+            The goal wasn&apos;t just to build another e-commerce site, but a proper B2B digital showroom designed to impress 
             international clients and generate business inquiries. The entire experience is crafted to feel high-end and unique, 
-            from the "stitching machine" loading animation to the immersive, full-screen product carousel.
+            from the &quot;stitching machine&quot; loading animation to the immersive, full-screen product carousel.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <TypographyH3 className="my-4 mt-8">Key Features</TypographyH3>
           <p className="font-mono mb-2">
-            • Creative Preloader: A unique "stitching machine" animation that draws the brand name on first load
-            • Unfolding Fabric Hero: An artistic "unfolding fabric" animation on the homepage
+            • Creative Preloader: A unique &quot;stitching machine&quot; animation that draws the brand name on first load
+            • Unfolding Fabric Hero: An artistic &quot;unfolding fabric&quot; animation on the homepage
             • Immersive Product Carousel: A full-screen, interactive carousel to showcase products
             • Interactive Contact Form: A guided, multi-step inquiry form
             • Secure Admin Dashboard: Full product management with CRUD operations
@@ -350,11 +350,7 @@ const projects: Project[] = [
           </p>
           <SlideShow
             images={[
-              `${BASE_PATH}/sarvamexports/1.png`,
-              `${BASE_PATH}/sarvamexports/2.png`,
-              `${BASE_PATH}/sarvamexports/3.png`,
-              `${BASE_PATH}/sarvamexports/4.png`,
-              `${BASE_PATH}/sarvamexports/5.png`,
+              `${BASE_PATH}/sarvamexports/1.svg`,
             ]}
           />
         </div>
@@ -365,8 +361,8 @@ const projects: Project[] = [
     id: "snippetcolab",
     category: "Code Collaboration Platform",
     title: "SnippetColab",
-    src: "/assets/projects-screenshots/snippetcolab/1.png",
-    screenshots: ["1.png", "2.png", "3.png", "4.png", "5.png"],
+    src: "/assets/projects-screenshots/snippetcolab/1.svg",
+    screenshots: ["1.svg"],
     live: "https://snippet-colab.vercel.app/",
     github: "https://github.com/Praveenkanna16/SnippetColab",
     skills: {
@@ -405,11 +401,7 @@ const projects: Project[] = [
           </p>
           <SlideShow
             images={[
-              `${BASE_PATH}/snippetcolab/1.png`,
-              `${BASE_PATH}/snippetcolab/2.png`,
-              `${BASE_PATH}/snippetcolab/3.png`,
-              `${BASE_PATH}/snippetcolab/4.png`,
-              `${BASE_PATH}/snippetcolab/5.png`,
+              `${BASE_PATH}/snippetcolab/1.svg`,
             ]}
           />
         </div>

@@ -1,113 +1,58 @@
-![Portfolio Preview](https://github.com/Abhiz2411/3D-interactive-portfolio/blob/main/public/assets/seo/og-image.png?raw=true)
+🚀 My Portfolio Website
 
-# 🚀 My Portfolio Website
+Welcome to my personal portfolio website! 🎉 This project showcases my skills, projects, and creativity in a visually stunning and interactive manner.
 
-Welcome to the repository for my personal portfolio website! 🎉 This project is a culmination of creativity, technology, and my dedication to showcasing my skills, projects, and personality in a visually stunning and interactive manner.
+🔥 Features
 
-### Live preview: https://www.abhijitzende.com/
+🎹 3D Interactive Animations
 
-![Preview](https://github.com/Abhiz2411/3D-interactive-portfolio/blob/main/public/assets/preview_video.gif?raw=true)
+Features a custom-made interactive keyboard built with Spline.
 
-https://github.com/Abhiz2411/3D-interactive-portfolio/blob/main/preview_video.mp4
+Each keycap represents a skill and reveals titles and descriptions on hover.
 
-This project is **inspired** by the amazing work of [Naresh Khatri](https://github.com/Naresh-Khatri/Portfolio). His innovative approach to web design and attention to detail has been a huge influence. Thank you, Naresh! 🙏
+Smooth, responsive 3D interactions that engage visitors.
 
-## 🔥 Features
+✨ Slick Interactions & Animations
 
-Here are the key highlights of my portfolio:
+Powered by GSAP and Framer Motion for smooth animations on scroll, hover, and element reveals.
 
-### 🎹 **3D Interactive Animations**
-- Features a custom-made interactive keyboard built with **Spline**.
-- Each keycap represents a skill and reveals titles and descriptions on hover for an immersive experience.
-- Smooth, responsive 3D interactions that captivate visitors.
+Creative motion designs enhance storytelling and user experience.
 
-### ✨ **Slick Interactions & Animations**
-- Powered by **GSAP** and **Framer Motion**, delivering buttery-smooth animations on scroll, hover, and element reveals.
-- Creative motion designs that enhance storytelling and keep users engaged.
+🌌 Space-Themed Design
 
-### 🌌 **Space-Themed Design**
-- Particles floating on a dark, cosmic background simulate an outer-space vibe.
-- Adds a unique and futuristic look to the portfolio.
+Particles floating on a dark, cosmic background create a futuristic look.
 
-### 📱 **Responsive Design**
-- Fully responsive layout ensures the website looks and functions beautifully on all devices.
-- Optimized for both desktop and mobile experiences.
+Adds a unique and immersive aesthetic to the portfolio.
 
-### 🧠 **Innovative Web Design**
-- Combines cutting-edge technology with an intuitive user experience.
-- Creative use of animations and visuals to push the boundaries of modern web design.
+📱 Responsive Design
 
-## 🛠️ Tech Stack
+Fully responsive layout ensures the website looks and functions beautifully on all devices.
 
-The portfolio website is built using the following tools and technologies:
+Optimized for both desktop and mobile experiences.
 
-- **Frontend:** Next.js, React, Tailwind CSS, Shadcn, Aceternity UI
-- **Animations:** GSAP, Framer Motion, Spline Runtime
-- **Other Tools:** Resend, Socket.io, Zod
+🧠 Innovative Web Design
 
-## 🌟 Getting Started
+Combines modern technology with an intuitive user experience.
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Abhiz2411/3D-interactive-portfolio.git
-   ```
+Creative use of animations and visuals to push the boundaries of modern web design.
 
-2. Navigate to the project directory:
-   ```bash
-   cd 3D-interactive-portfolio
-   ```
+🛠️ Tech Stack
 
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
+Frontend: Next.js, React, Tailwind CSS, Shadcn, Aceternity UI
 
-4. Set up environment variables:
-   ```bash
-   # Create a .env.local file in the root directory
-   touch .env.local
+Animations: GSAP, Framer Motion, Spline Runtime
 
-   # Add your Resend API key
-   RESEND_API_KEY=your_resend_api_key_here
-   ```
+Other Tools: Resend, Socket.io, Zod
 
-5. Start the development server:
-   ```bash
-   npm run dev
-   ```
+💖 Acknowledgments
 
-6. Open your browser and navigate to:
-   ```
-   http://localhost:3000
-   ```
+This project is inspired by the amazing work of Naresh Khatri for his innovative approach to web design and attention to detail. 🙏
 
-## 🚀 Deployment
+📬 Contact
 
-This project is deployed using **Vercel** for its blazing-fast performance and ease of use. You can view the live site [here](https://www.abhijitzende.com/).
+Feel free to reach out for collaboration, feedback, or just to say hi! 😊
 
-### Setting up Resend API on Vercel
+Name: Praveen Kanna K R
 
-1. Sign up for a [Resend](https://resend.com) account and get your API key
-2. Go to your Vercel project settings
-3. Navigate to the "Environment Variables" section
-4. Add a new environment variable:
-   - Name: `RESEND_API_KEY`
-   - Value: Your Resend API key
-5. Save the changes and redeploy your application
+Email: krpraveenkanna06@gmail.com
 
-Note: Make sure to keep your API key secret and never commit it to your repository.
-
-## 💖 Acknowledgments
-
-A huge shoutout to [Naresh Khatri](https://github.com/Naresh-Khatri/Portfolio) for the inspiration and ideas that sparked this journey! 💡 If you're interested in creative web design, definitely check out his work.
-
-## 📬 Contact
-
-Feel free to reach out to me for collaboration, feedback, or just to say hi! 😊
-
-- **Email:** abhijitzende75@gmail.com
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/zende-abhijit/)
-
----
-
-⭐ If you like this project, don't forget to give it a star!
