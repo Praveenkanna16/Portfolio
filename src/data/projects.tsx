@@ -309,8 +309,8 @@ const projects: Project[] = [
     id: "ecommerce",
     category: "MERN Stack",
     title: "E-Commerce Website",
-    src: "/assets/projects-screenshots/sarvamexports/1.svg", // Reusing placeholder
-    screenshots: ["1.svg"],
+    src: "/assets/projects-screenshots/ecommerce/placeholder.png",
+    screenshots: ["placeholder.png"],
     live: "https://sarvam-exports.vercel.app/", // Keeping valid link for demo
     github: "https://github.com/Praveenkanna16/Sarvam-Exports",
     skills: {
@@ -343,7 +343,7 @@ const projects: Project[] = [
           </p>
           <SlideShow
             images={[
-              `${BASE_PATH}/sarvamexports/1.svg`,
+              `${BASE_PATH}/ecommerce/placeholder.png`,
             ]}
           />
         </div>
@@ -354,8 +354,8 @@ const projects: Project[] = [
     id: "codecolab",
     category: "MERN + WebSockets",
     title: "CodeColab",
-    src: "/assets/projects-screenshots/snippetcolab/1.svg",
-    screenshots: ["1.svg"],
+    src: "/assets/projects-screenshots/codecolab/placeholder.png",
+    screenshots: ["placeholder.png"],
     live: "https://snippet-colab.vercel.app/",
     github: "https://github.com/Praveenkanna16/SnippetColab",
     skills: {
@@ -386,7 +386,7 @@ const projects: Project[] = [
           </p>
           <SlideShow
             images={[
-              `${BASE_PATH}/snippetcolab/1.svg`,
+              `${BASE_PATH}/codecolab/placeholder.png`,
             ]}
           />
         </div>
@@ -397,8 +397,8 @@ const projects: Project[] = [
     id: "scmsystem",
     category: "MERN Stack",
     title: "SCM System for Textile Exports",
-    src: "/assets/projects-screenshots/sarvamexports/1.svg", // Reusing image
-    screenshots: ["1.svg"],
+    src: "/assets/projects-screenshots/scmsystem/placeholder.png",
+    screenshots: ["placeholder.png"],
     live: "https://sarvam-exports.vercel.app/",
     github: "https://github.com/Praveenkanna16/Sarvam-Exports",
     skills: {
@@ -429,7 +429,7 @@ const projects: Project[] = [
           </p>
           <SlideShow
             images={[
-              `${BASE_PATH}/sarvamexports/1.svg`,
+              `${BASE_PATH}/scmsystem/placeholder.png`,
             ]}
           />
         </div>
@@ -440,8 +440,8 @@ const projects: Project[] = [
     id: "genai",
     category: "AI Application",
     title: "GenAI Web App",
-    src: "/assets/projects-screenshots/myportfolio/landing.png", // Placeholder
-    screenshots: ["landing.png"],
+    src: "/assets/projects-screenshots/genai/placeholder.png",
+    screenshots: ["placeholder.png"],
     live: "https://praveenkannakr.dev/", // Placeholder link
     github: "https://github.com/Praveenkanna16",
     skills: {
@@ -486,8 +486,8 @@ const projects: Project[] = [
     id: "portfolio",
     category: "React, Three.js",
     title: "3D Portfolio Website",
-    src: "/assets/projects-screenshots/myportfolio/landing.png",
-    screenshots: ["landing.png", "skills.png", "projects.png"],
+    src: "/assets/projects-screenshots/genai/placeholder.png",
+    screenshots: ["placeholder.png", "skills.png", "projects.png"],
     live: "https://praveenkannakr.dev/",
     github: "https://github.com/Praveenkanna16/3D-interactive-portfolio",
     skills: {
