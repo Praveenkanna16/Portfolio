@@ -242,55 +242,55 @@ const PROJECT_SKILLS = {
     title: "OpenAI",
     bg: "black",
     fg: "white",
-    icon: <img src="assets/icons/openai-svgrepo-com_white.svg" alt="OpenAI"/>,
+    icon: <img src="assets/icons/openai-svgrepo-com_white.svg" alt="OpenAI" />,
   },
   netlify: {
     title: "Netlify",
     bg: "black",
     fg: "white",
-    icon: <SiNetlify/>,
+    icon: <SiNetlify />,
   },
   html: {
     title: "HTML5",
     bg: "black",
     fg: "white",
-    icon: <SiHtml5/>,
+    icon: <SiHtml5 />,
   },
   css: {
     title: "CSS3",
     bg: "black",
     fg: "white",
-    icon: <SiCss3/>,
+    icon: <SiCss3 />,
   },
   bootstrap: {
     title: "Bootstrap",
     bg: "black",
     fg: "white",
-    icon: <SiBootstrap/>,
+    icon: <SiBootstrap />,
   },
   maven: {
     title: "Maven",
     bg: "black",
     fg: "white",
-    icon: <SiApachemaven/>,
+    icon: <SiApachemaven />,
   },
   java: {
     title: "Java",
     bg: "black",
     fg: "white",
-    icon: <img src="assets/icons/icons8-java.svg" alt="Java"/>,
+    icon: <img src="assets/icons/icons8-java.svg" alt="Java" />,
   },
   cplusplus: {
     title: "C++",
     bg: "black",
     fg: "white",
-    icon: <SiCplusplus/>,
+    icon: <SiCplusplus />,
   },
   arduino: {
     title: "Arduino",
     bg: "black",
     fg: "white",
-    icon: <SiArduino/>,
+    icon: <SiArduino />,
   },
 };
 export type Project = {
@@ -305,13 +305,13 @@ export type Project = {
   live: string;
 };
 const projects: Project[] = [
-  { // 01. Sarvam Exports project
-    id: "sarvamexports",
-    category: "B2B Digital Showroom",
-    title: "Sarvam Exports",
-    src: "/assets/projects-screenshots/sarvamexports/1.svg",
+  { // 01. E-Commerce Website
+    id: "ecommerce",
+    category: "MERN Stack",
+    title: "E-Commerce Website",
+    src: "/assets/projects-screenshots/sarvamexports/1.svg", // Reusing placeholder
     screenshots: ["1.svg"],
-    live: "https://sarvam-exports.vercel.app/",
+    live: "https://sarvam-exports.vercel.app/", // Keeping valid link for demo
     github: "https://github.com/Praveenkanna16/Sarvam-Exports",
     skills: {
       frontend: [PROJECT_SKILLS.js, PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind, PROJECT_SKILLS.html, PROJECT_SKILLS.css],
@@ -321,32 +321,25 @@ const projects: Project[] = [
       return (
         <div>
           <TypographyP className="font-mono text-2xl text-center">
-            Sarvam Exports - A B2B Digital Showroom
+            E-Commerce Website
           </TypographyP>
           <TypographyP className="font-mono ">
-            I built this project to create a modern, elegant, and highly interactive web presence for a home textile export company. 
-            The goal wasn&apos;t just to build another e-commerce site, but a proper B2B digital showroom designed to impress 
-            international clients and generate business inquiries. The entire experience is crafted to feel high-end and unique, 
-            from the &quot;stitching machine&quot; loading animation to the immersive, full-screen product carousel.
+            Built a comprehensive e-commerce platform featuring secure authentication, dynamic product catalog, and
+            shopping cart. Integrated REST APIs for real-time data and implemented a fully responsive UI for mobile
+            and desktop users.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <TypographyH3 className="my-4 mt-8">Key Features</TypographyH3>
           <p className="font-mono mb-2">
-            • Creative Preloader: A unique &quot;stitching machine&quot; animation that draws the brand name on first load
-            • Unfolding Fabric Hero: An artistic &quot;unfolding fabric&quot; animation on the homepage
-            • Immersive Product Carousel: A full-screen, interactive carousel to showcase products
-            • Interactive Contact Form: A guided, multi-step inquiry form
-            • Secure Admin Dashboard: Full product management with CRUD operations
-            • Image Uploads: Seamlessly uploads product images to Cloudinary
-            • Protected Routes: Uses JWT for secure admin access
+            • Secure Authentication: JWT-based user login and registration
+            • Dynamic Catalog: Real-time product listings and filters
+            • Shopping Cart: Full cart management with state persistence
+            • Responsive UI: Optimized for all devices using Tailwind CSS
+            • Admin Dashboard: Product and order management
           </p>
           <TypographyH3 className="my-4 mt-8">Tech Stack</TypographyH3>
           <p className="font-mono mb-2">
-            Frontend: React, React Router, Redux Toolkit<br/>
-            Backend: Node.js, Express.js<br/>
-            Database: MongoDB with Mongoose<br/>
-            Image Hosting: Cloudinary<br/>
-            Authentication: JWT & bcryptjs
+            Stack: MERN (MongoDB, Express, React, Node.js)
           </p>
           <SlideShow
             images={[
@@ -357,47 +350,39 @@ const projects: Project[] = [
       );
     },
   },
-  { // 02. SnippetColab project
-    id: "snippetcolab",
-    category: "Code Collaboration Platform",
-    title: "SnippetColab",
+  { // 02. CodeColab
+    id: "codecolab",
+    category: "MERN + WebSockets",
+    title: "CodeColab",
     src: "/assets/projects-screenshots/snippetcolab/1.svg",
     screenshots: ["1.svg"],
     live: "https://snippet-colab.vercel.app/",
     github: "https://github.com/Praveenkanna16/SnippetColab",
     skills: {
       frontend: [PROJECT_SKILLS.js, PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind, PROJECT_SKILLS.html, PROJECT_SKILLS.css],
-      backend: [PROJECT_SKILLS.node, PROJECT_SKILLS.express, PROJECT_SKILLS.mongo, PROJECT_SKILLS.firebase],
+      backend: [PROJECT_SKILLS.node, PROJECT_SKILLS.express, PROJECT_SKILLS.mongo, PROJECT_SKILLS.sockerio],
     },
     get content() {
       return (
         <div>
           <TypographyP className="font-mono text-2xl text-center">
-            SnippetColab - Code Collaboration Platform
+            CodeColab - Real-time Collaboration
           </TypographyP>
           <TypographyP className="font-mono ">
-            My full-stack project to solve that big headache: where did that code snippet go?! I built this proper hub for dev teams 
-            to save, review, and comment on code in one place. It features a rich Monaco editor (just like in VS Code!) for a great 
-            coding experience. Built on the MERN stack (React, Node.js, Express, MongoDB).
+            Developed a real-time collaborative coding environment allowing multiple users to edit code simultaneously
+            with syntax highlighting.
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <TypographyH3 className="my-4 mt-8">Key Features</TypographyH3>
           <p className="font-mono mb-2">
-            • Rich Monaco Editor: VS Code-like coding experience
-            • Code Snippet Management: Save, organize, and categorize code snippets
-            • Team Collaboration: Share and comment on code with team members
-            • Search & Filter: Find snippets quickly with advanced search
-            • Syntax Highlighting: Support for multiple programming languages
-            • User Authentication: Secure login and user management
-            • Real-time Updates: Live collaboration features
+            • Real-time Editing: Synchronized code changes via WebSockets (Socket.io)
+            • Syntax Highlighting: Support for multiple languages using Monaco Editor
+            • Room Management: Create and join private coding sessions
+            • Chat Feature: Built-in communication for collaborators
           </p>
           <TypographyH3 className="my-4 mt-8">Tech Stack</TypographyH3>
           <p className="font-mono mb-2">
-            Frontend: React, Monaco Editor, Tailwind CSS<br/>
-            Backend: Node.js, Express.js<br/>
-            Database: MongoDB with Mongoose<br/>
-            Authentication: JWT & bcryptjs<br/>
-            Deployment: Vercel (Frontend), Render (Backend)
+            Stack: MERN, Socket.io, Monaco Editor
           </p>
           <SlideShow
             images={[
@@ -408,70 +393,158 @@ const projects: Project[] = [
       );
     },
   },
-  // { // 03. Portfolio project
-  //   id: "portfolio",
-  //   category: "Portfolio",
-  //   title: "My Portfolio",
-  //   src: "/assets/projects-screenshots/myportfolio/landing.png",
-  //   screenshots: ["landing.png", "skills.png", "projects.png"],
-  //   live: "https://praveenkannakr.dev/",
-  //   github: "https://github.com/Praveenkanna16/3D-interactive-portfolio",
-  //   skills: {
-  //     frontend: [
-  //       PROJECT_SKILLS.ts,
-  //       PROJECT_SKILLS.next,
-  //       PROJECT_SKILLS.shadcn,
-  //       PROJECT_SKILLS.aceternity,
-  //       PROJECT_SKILLS.framerMotion,
-  //       PROJECT_SKILLS.tailwind,
-  //       PROJECT_SKILLS.spline,
-  //     ],
-  //     backend: [],
-  //   },
-  //   get content() {
-  //     return (
-  //       <div>
-  //         <TypographyP className="font-mono ">
-  //           Welcome to my digital playground, where creativity meets code in the
-  //           most innovative way possible.
-  //         </TypographyP>
-  //         <ProjectsLinks live={this.live} repo={this.github} />
-  //         <TypographyH3 className="my-4 mt-8">
-  //           Beautiful 3D Objects{" "}
-  //         </TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           Experience the interactive 3D keyboard that showcases my skills in a unique way. 
-  //           Each keycap reveals different technologies I work with, creating an engaging 
-  //           and memorable user experience.
-  //         </p>
-  //         <SlideShow
-  //           images={[
-  //             `${BASE_PATH}/myportfolio/landing.png`,
-  //             `${BASE_PATH}/myportfolio/skills.png`,
-  //           ]}
-  //         />
-  //         <TypographyH3 className="my-4 ">Modern Design</TypographyH3>
-  //         <p className="font-mono mb-2">
-  //           Clean, modern interface with smooth animations and responsive design.
-  //         </p>
-  //         <SlideShow images={[`${BASE_PATH}/myportfolio/navbar.png`]} />
-  //         <TypographyH3 className="my-4 mt-8">Projects Showcase</TypographyH3>
+  { // 03. SCM System for Textile Exports
+    id: "scmsystem",
+    category: "MERN Stack",
+    title: "SCM System for Textile Exports",
+    src: "/assets/projects-screenshots/sarvamexports/1.svg", // Reusing image
+    screenshots: ["1.svg"],
+    live: "https://sarvam-exports.vercel.app/",
+    github: "https://github.com/Praveenkanna16/Sarvam-Exports",
+    skills: {
+      frontend: [PROJECT_SKILLS.js, PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind],
+      backend: [PROJECT_SKILLS.node, PROJECT_SKILLS.express, PROJECT_SKILLS.mongo],
+    },
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono text-2xl text-center">
+            SCM System for Textile Exports
+          </TypographyP>
+          <TypographyP className="font-mono ">
+            Engineered a supply chain management system to track inventory, handle shipments, and manage vendor
+            invoicing efficiently.
+          </TypographyP>
+          <ProjectsLinks live={this.live} repo={this.github} />
+          <TypographyH3 className="my-4 mt-8">Key Features</TypographyH3>
+          <p className="font-mono mb-2">
+            • Inventory Tracking: Real-time stock monitoring
+            • Shipment Management: End-to-end logistics tracking
+            • Vendor Invoicing: Automated invoice generation and management
+            • Data Visualization: Analytics dashboard for supply chain metrics
+          </p>
+          <TypographyH3 className="my-4 mt-8">Tech Stack</TypographyH3>
+          <p className="font-mono mb-2">
+            Stack: MERN (MongoDB, Express, React, Node.js)
+          </p>
+          <SlideShow
+            images={[
+              `${BASE_PATH}/sarvamexports/1.svg`,
+            ]}
+          />
+        </div>
+      );
+    },
+  },
+  { // 04. GenAI Web App
+    id: "genai",
+    category: "AI Application",
+    title: "GenAI Web App",
+    src: "/assets/projects-screenshots/myportfolio/landing.png", // Placeholder
+    screenshots: ["landing.png"],
+    live: "https://praveenkannakr.dev/", // Placeholder link
+    github: "https://github.com/Praveenkanna16",
+    skills: {
+      frontend: [PROJECT_SKILLS.next, PROJECT_SKILLS.react, PROJECT_SKILLS.tailwind],
+      backend: [PROJECT_SKILLS.python, PROJECT_SKILLS.openai],
+    },
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono text-2xl text-center">
+            GenAI Web App
+          </TypographyP>
+          <TypographyP className="font-mono ">
+            Developing a generative AI application exploring prompt engineering, structured outputs, and RAG pipelines
+            using vector databases.
+          </TypographyP>
+          <div className="flex flex-col md:flex-row items-center justify-start gap-3 my-3 mb-8">
+            <Button variant={"outline"} size={"sm"} disabled>
+              In Progress
+            </Button>
+          </div>
+          <TypographyH3 className="my-4 mt-8">Key Features</TypographyH3>
+          <p className="font-mono mb-2">
+            • Prompt Engineering: Optimized system prompts for accurate outputs
+            • RAG Pipeline: Retrieval Augmented Generation with vector stores
+            • Structured Output: Consistent JSON responses for UI integration
+          </p>
+          <TypographyH3 className="my-4 mt-8">Tech Stack</TypographyH3>
+          <p className="font-mono mb-2">
+            Stack: Next.js, Python, OpenAI API, Vector DB
+          </p>
+          <SlideShow
+            images={[
+              `${BASE_PATH}/myportfolio/landing.png`,
+            ]}
+          />
+        </div>
+      );
+    },
+  },
+  { // 05. 3D Portfolio Website
+    id: "portfolio",
+    category: "React, Three.js",
+    title: "3D Portfolio Website",
+    src: "/assets/projects-screenshots/myportfolio/landing.png",
+    screenshots: ["landing.png", "skills.png", "projects.png"],
+    live: "https://praveenkannakr.dev/",
+    github: "https://github.com/Praveenkanna16/3D-interactive-portfolio",
+    skills: {
+      frontend: [
+        PROJECT_SKILLS.ts,
+        PROJECT_SKILLS.next,
+        PROJECT_SKILLS.shadcn,
+        PROJECT_SKILLS.aceternity,
+        PROJECT_SKILLS.framerMotion,
+        PROJECT_SKILLS.tailwind,
+        PROJECT_SKILLS.spline,
+      ],
+      backend: [],
+    },
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono text-2xl text-center">
+            3D Portfolio Website
+          </TypographyP>
+          <TypographyP className="font-mono ">
+            Created an immersive 3D portfolio with smooth navigation and interactive animations, fully deployed for production.
+          </TypographyP>
+          <ProjectsLinks live={this.live} repo={this.github} />
+          <TypographyH3 className="my-4 mt-8">
+            Beautiful 3D Objects{" "}
+          </TypographyH3>
+          <p className="font-mono mb-2">
+            Experience the interactive 3D keyboard that showcases my skills in a unique way.
+            Each keycap reveals different technologies I work with, creating an engaging
+            and memorable user experience.
+          </p>
+          <SlideShow
+            images={[
+              `${BASE_PATH}/myportfolio/landing.png`,
+              `${BASE_PATH}/myportfolio/skills.png`,
+            ]}
+          />
+          <TypographyH3 className="my-4 ">Modern Design</TypographyH3>
+          <p className="font-mono mb-2">
+            Clean, modern interface with smooth animations and responsive design.
+          </p>
+          <SlideShow images={[`${BASE_PATH}/myportfolio/navbar.png`]} />
+          <TypographyH3 className="my-4 mt-8">Projects Showcase</TypographyH3>
 
-  //         <p className="font-mono mb-2">
-  //           A curated collection of my best work — showcasing full-stack development skills.
-  //         </p>
-  //         <SlideShow
-  //           images={[
-  //             `${BASE_PATH}/myportfolio/projects.png`,
-  //             `${BASE_PATH}/myportfolio/project.png`,
-  //           ]}
-  //         />
-  //         <p className="font-mono mb-2 mt-8 text-center">
-  //           This portfolio represents my passion for creating exceptional digital experiences.
-  //         </p>
-  //       </div>
-  //     );
-  //   },
-  // },
+          <p className="font-mono mb-2">
+            A curated collection of my best work — showcasing full-stack development skills.
+          </p>
+          <SlideShow
+            images={[
+              `${BASE_PATH}/myportfolio/projects.png`,
+              `${BASE_PATH}/myportfolio/project.png`,
+            ]}
+          />
+        </div>
+      );
+    },
+  },
 ];
 export default projects;

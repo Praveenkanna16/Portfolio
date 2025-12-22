@@ -83,7 +83,7 @@ const HeroSection = () => {
               <div className="mt-8 md:ml-2 flex flex-col gap-3">
                 <Link
                   href={
-                    "https://drive.google.com/file/d/1VChd_mOdMiti2FK5NXcY8JTBMKyOc_l3/view?usp=sharing"
+                    "https://drive.google.com/file/d/1-U1V6D8mIcAioiOU54lNic0uPAQPUDUF/view?usp=sharing"
                   }
                   target="_blank"
                   className="flex-1"
